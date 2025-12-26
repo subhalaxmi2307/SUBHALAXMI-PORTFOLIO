@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A B SUBHALAXMI | Interactive Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="blob-glow"></div>
+    <div class="blob-glow secondary"></div>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">A B<span> SUBHALAXMI</span></div>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Proficiency</a></li>
+                <li><a href="#projects">Work</a></li>
+                <li><a href="#contact" class="nav-btn">Connect</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="hero" class="hero">
+        <div class="hero-container container">
+            <div class="hero-image">
+                <div class="img-outline"></div>
+                <img src="profile image.jfif" alt="A B SUBHALAXMI">
+            </div>
+            <div class="hero-text">
+                <span class="badge">Available for Hire</span>
+                <h1>Designing the <br><span>Digital Edge.</span></h1>
+                <p>Hi, I'm <strong>A B SUBHALAXMI</strong>. A Full-Stack enthusiast focused on building high-performance, responsive, and visually stunning digital experiences.</p>
+                <div class="hero-btns">
+                    <a href="#projects" class="btn-glow">View My Work</a>
+                    <div class="hero-socials">
+                        <a href="https://www.linkedin.com/in/a-b-subhalaxmi-1aa6a5344?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" aria-label="LinkedIn">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                        </a>
+                        <a href="https://github.com/subhalaxmi2307" target="_blank" aria-label="GitHub">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                        </a>
+                        <a href="https://twitter.com/yourusername" target="_blank" aria-label="Twitter">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"></path></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="container">
+        <h2 class="section-title">Technical <span>Expertise</span></h2>
+        <div class="skills-wrapper">
+            <div class="skill-box">
+                <div class="skill-header"><span>Frontend Architecture</span><span>95%</span></div>
+                <div class="progress-line"><span style="width: 95%;"></span></div>
+            </div>
+            <div class="skill-box">
+                <div class="skill-header"><span>UI/UX Interface Design</span><span>88%</span></div>
+                <div class="progress-line"><span style="width: 88%;"></span></div>
+            </div>
+            <div class="skill-box">
+                <div class="skill-header"><span>AI&ML</span><span>92%</span></div>
+                <div class="progress-line"><span style="width: 92%;"></span></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="container">
+        <h2 class="section-title">Selected <span>Work</span></h2>
+        <div class="project-grid">
+            <div class="project-card">
+                <div class="project-img grad-1">Portfolio v2.0</div>
+                <div class="project-content">
+                    <h3>Interactive Dashboard</h3>
+                    <p>Designed with glassmorphism and real-time data visualization layouts.</p>
+                    <div class="tags"><span>HTML5</span><span>CSS3</span></div>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-img grad-2">E-Comm Hub</div>
+                <div class="project-content">
+                    <h3>Skyline Retail</h3>
+                    <p>Seamless storefront experience with smooth transitions and CSS animations.</p>
+                    <div class="tags"><span>Modern UI</span><span>Grid</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="bg-light">
+        <div class="container">
+            <h2 class="section-title">Contact Me</h2>
+            <form class="contact-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" rows="5"></textarea>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 A B SUBHALAXMI. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
